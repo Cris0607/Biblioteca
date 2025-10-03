@@ -1,8 +1,8 @@
 public class Bibliotca {
     public static void main(String[] args) {
         //Creacion de usuarios, libros y revistas
-        Usuario u1 = new Usuario("Cristhian");
-        Usuario u2 = new Usuario("David");
+        Prestamo u1 = new Prestamo("Cristhian");
+        Prestamo u2 = new Prestamo("David");
         Libro l1 = new Libro("Odisea");
         Libro l2 = new Libro("Cien anios de Soledad");
         Revista r1 = new Revista("GamePro");

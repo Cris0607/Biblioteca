@@ -1,5 +1,6 @@
 public abstract class Material {
     protected String nombre;
+    //Prestado o no
     protected boolean estado;
 
     public Material(String nombre) {
